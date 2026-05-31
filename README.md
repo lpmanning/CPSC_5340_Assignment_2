@@ -1,8 +1,7 @@
 ![alt text](https://github.com/ajariwala1/Favorites/blob/main/Docs/banner_au.png?raw=true)
 
 
-:stop_sign: `Incomplete` <br/>
-:bangbang: `Skeleton Project`
+:bangbang: `Complete from Skeleton Project`
 
 # Favorites
 
