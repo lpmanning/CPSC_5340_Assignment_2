@@ -1,7 +1,7 @@
 ![alt text](https://github.com/ajariwala1/Favorites/blob/main/Docs/banner_au.png?raw=true)
 
 
-:bangbang: `Complete from Skeleton Project`
+:bangbang: `Completed from Skeleton Project`
 
 # Favorites
 
